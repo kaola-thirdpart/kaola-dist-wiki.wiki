@@ -1,1 +1,1 @@
-![](/kaola-thirdpart/kaola-dist-wiki/blob/master/1234.png?raw=true)
+![](/kaola-thirdpart/kaola-dist-wiki/blob/master/%E5%88%86%E9%94%80pop%E5%BA%97.png?raw=true)
